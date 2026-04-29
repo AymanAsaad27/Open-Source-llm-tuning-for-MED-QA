@@ -23,3 +23,8 @@ wandb/
 data/raw/
 *.jsonl
 *.parquet
+backup_today.tar.gz
+results/combined_index/corpus.pkl
+results/combined_index/
+*.pkl
+*.tar.gz
