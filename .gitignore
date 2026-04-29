@@ -1,0 +1,25 @@
+# Model weights - too large for GitHub (>14GB each)
+models/
+*.bin
+*.safetensors
+*.pt
+*.pth
+
+# FAISS index - large
+*.faiss
+*.index
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Outputs and logs
+results/*.txt
+logs/
+wandb/
+
+# Data (182k samples too large)
+data/raw/
+*.jsonl
+*.parquet

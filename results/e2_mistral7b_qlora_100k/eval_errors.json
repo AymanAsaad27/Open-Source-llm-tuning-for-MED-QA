@@ -1,0 +1,1202 @@
+[
+  {
+    "index": 0,
+    "prompt": "You are a medical expert.\n\nQuestion:\nWhich of the following is not true for myelinated nerve fibers:\n\nOptions:\nA) Impulse through myelinated fibers is slower than non-myelinated fibers\nB) Membrane cur",
+    "ground_truth": "A",
+    "predicted": "D",
+    "scores": {
+      "A": 19.59375,
+      "B": 18.15625,
+      "C": 18.234375,
+      "D": 20.09375
+    }
+  },
+  {
+    "index": 5,
+    "prompt": "You are a medical expert.\n\nQuestion:\nConcentration of tropicamide:\n\nOptions:\nA) 0.01\nB) 0.02\nC) 0.03\nD) 0.04\n\nAnswer with only A, B, C, or D.",
+    "ground_truth": "A",
+    "predicted": "B",
+    "scores": {
+      "A": 18.890625,
+      "B": 19.078125,
+      "C": 18.8125,
+      "D": 18.328125
+    }
+  },
+  {
+    "index": 7,
+    "prompt": "You are a medical expert.\n\nQuestion:\nWhich of the following are not a branch of external carotid Aery in Kiesselbach's plexus.\n\nOptions:\nA) Sphenopalatine aery\nB) Anterior ethmoidal aery\nC) Greater pa",
+    "ground_truth": "B",
+    "predicted": "D",
+    "scores": {
+      "A": 18.671875,
+      "B": 18.75,
+      "C": 19.25,
+      "D": 19.4375
+    }
+  },
+  {
+    "index": 9,
+    "prompt": "You are a medical expert.\n\nQuestion:\nA blue new born presents with cyanosis. The X\u2013ray chest reveal oligaemic lung field and normal sized heart. Most likely diagnosis is \u2013\n\nOptions:\nA) Ebstein's anoma",
+    "ground_truth": "B",
+    "predicted": "C",
+    "scores": {
+      "A": 19.171875,
+      "B": 19.15625,
+      "C": 19.75,
+      "D": 18.21875
+    }
+  },
+  {
+    "index": 13,
+    "prompt": "You are a medical expert.\n\nQuestion:\nGait apraxia is seen in thromboembolic episode involving:\n\nOptions:\nA) ACA\nB) MCA\nC) PCA\nD) Posterior choroidal aery\n\nAnswer with only A, B, C, or D.",
+    "ground_truth": "A",
+    "predicted": "B",
+    "scores": {
+      "A": 19.296875,
+      "B": 19.953125,
+      "C": 19.328125,
+      "D": 17.796875
+    }
+  },
+  {
+    "index": 14,
+    "prompt": "You are a medical expert.\n\nQuestion:\nHeavy forces on periodontal ligament causes:\n\nOptions:\nA) Hyalinization\nB) Osteoclastic activity around tooth\nC) Osteoblastic activity around tooth\nD) Crest bone r",
+    "ground_truth": "A",
+    "predicted": "B",
+    "scores": {
+      "A": 17.890625,
+      "B": 19.21875,
+      "C": 18.609375,
+      "D": 18.640625
+    }
+  },
+  {
+    "index": 18,
+    "prompt": "You are a medical expert.\n\nQuestion:\nCharacteristic of venous blood flow of lower limb in duplex Doppler is?\n\nOptions:\nA) Monophasic\nB) Biphasic\nC) Triphasic\nD) Non phasic\n\nAnswer with only A, B, C, o",
+    "ground_truth": "A",
+    "predicted": "C",
+    "scores": {
+      "A": 18.328125,
+      "B": 19.40625,
+      "C": 20.515625,
+      "D": 17.078125
+    }
+  },
+  {
+    "index": 20,
+    "prompt": "You are a medical expert.\n\nQuestion:\n2, 3-BPG binds to sites of haemoglobin and the affinity for oxygen\n\nOptions:\nA) 4, decreases\nB) 1, decreases\nC) 4, increases\nD) 1, increases\n\nAnswer with only A, B",
+    "ground_truth": "B",
+    "predicted": "A",
+    "scores": {
+      "A": 18.703125,
+      "B": 18.3125,
+      "C": 18.5625,
+      "D": 18.078125
+    }
+  },
+  {
+    "index": 21,
+    "prompt": "You are a medical expert.\n\nQuestion:\nHighest concentration of oxygen is delivered through?\n\nOptions:\nA) Nasal cannula\nB) Venturi mask\nC) Bag and mask\nD) Mask with reservoir\n\nAnswer with only A, B, C, ",
+    "ground_truth": "C",
+    "predicted": "D",
+    "scores": {
+      "A": 19.0625,
+      "B": 19.1875,
+      "C": 18.015625,
+      "D": 20.28125
+    }
+  },
+  {
+    "index": 23,
+    "prompt": "You are a medical expert.\n\nQuestion:\nA mother is Hbs Ag positive and anti Hbe Ag positive. Risk of transmission of Hep. B in child is:\n\nOptions:\nA) 20%\nB) 50%\nC) 0%\nD) 90%\n\nAnswer with only A, B, C, o",
+    "ground_truth": "A",
+    "predicted": "B",
+    "scores": {
+      "A": 19.15625,
+      "B": 19.25,
+      "C": 19.21875,
+      "D": 18.3125
+    }
+  },
+  {
+    "index": 24,
+    "prompt": "You are a medical expert.\n\nQuestion:\nIn a patient with competent lips together at rest, the lip\nline is opposite the tips of the upper incisors. The lip line is then described as\n\nOptions:\nA) Average\n",
+    "ground_truth": "D",
+    "predicted": "A",
+    "scores": {
+      "A": 20.0625,
+      "B": 18.96875,
+      "C": 18.140625,
+      "D": 19.390625
+    }
+  },
+  {
+    "index": 26,
+    "prompt": "You are a medical expert.\n\nQuestion:\nThe current bar clasp design used is:\n\nOptions:\nA) Mesio-occlusal rest\nB) Disto-occlusal rest\nC) Mesial or distal depending on the situation\nD) Choice of the denti",
+    "ground_truth": "A",
+    "predicted": "C",
+    "scores": {
+      "A": 19.078125,
+      "B": 18.984375,
+      "C": 19.234375,
+      "D": 18.0
+    }
+  },
+  {
+    "index": 30,
+    "prompt": "You are a medical expert.\n\nQuestion:\nWhich vitamin is required for glycogen Phosphorylase?\n\nOptions:\nA) PLP\nB) TPP\nC) Riboflavin\nD) Lipoic acid\n\nAnswer with only A, B, C, or D.",
+    "ground_truth": "A",
+    "predicted": "B",
+    "scores": {
+      "A": 20.03125,
+      "B": 20.046875,
+      "C": 19.03125,
+      "D": 18.984375
+    }
+  },
+  {
+    "index": 34,
+    "prompt": "You are a medical expert.\n\nQuestion:\nIn Erythroblastosis fetalis not involved is \u2013\n\nOptions:\nA) Anti C\nB) Anti D\nC) Anti E\nD) Anti Lewis\n\nAnswer with only A, B, C, or D.",
+    "ground_truth": "D",
+    "predicted": "A",
+    "scores": {
+      "A": 19.546875,
+      "B": 18.203125,
+      "C": 19.421875,
+      "D": 19.421875
+    }
+  },
+  {
+    "index": 35,
+    "prompt": "You are a medical expert.\n\nQuestion:\nA dentist suffered from Hepatitis B infection 3 months back. His laboratory tests are normal, but he is not allowed by the medical board to do surgical practice. H",
+    "ground_truth": "C",
+    "predicted": "A",
+    "scores": {
+      "A": 19.953125,
+      "B": 19.8125,
+      "C": 19.1875,
+      "D": 17.125
+    }
+  },
+  {
+    "index": 36,
+    "prompt": "You are a medical expert.\n\nQuestion:\nA pediatrician in a district hospital with specialization neonatal care unit calls an ophthalmologist for consultation for which of the following?\n\nOptions:\nA) A n",
+    "ground_truth": "B",
+    "predicted": "C",
+    "scores": {
+      "A": 17.71875,
+      "B": 18.578125,
+      "C": 19.625,
+      "D": 18.421875
+    }
+  },
+  {
+    "index": 37,
+    "prompt": "You are a medical expert.\n\nQuestion:\nIn a child with active liver failure, the most important prognosis factor for death is \u2013\n\nOptions:\nA) Increasing transaminases\nB) Increasing bilirubin\nC) Increasin",
+    "ground_truth": "D",
+    "predicted": "C",
+    "scores": {
+      "A": 18.421875,
+      "B": 18.5,
+      "C": 19.8125,
+      "D": 19.375
+    }
+  },
+  {
+    "index": 38,
+    "prompt": "You are a medical expert.\n\nQuestion:\nA patient went into shock immediately after normal delivery, likely cause:\n\nOptions:\nA) Amniotic fluid embolism\nB) PPH\nC) Uterine inversion\nD) Eclampsia\n\nAnswer wi",
+    "ground_truth": "C",
+    "predicted": "B",
+    "scores": {
+      "A": 19.96875,
+      "B": 20.125,
+      "C": 18.109375,
+      "D": 17.40625
+    }
+  },
+  {
+    "index": 39,
+    "prompt": "You are a medical expert.\n\nQuestion:\nA patient presented with flat topped violaceous papules, thinning of nails and onycholysis. What is the microscopic finding observed in this patient?\n\nOptions:\nA) ",
+    "ground_truth": "C",
+    "predicted": "D",
+    "scores": {
+      "A": 18.640625,
+      "B": 19.375,
+      "C": 18.296875,
+      "D": 19.546875
+    }
+  },
+  {
+    "index": 40,
+    "prompt": "You are a medical expert.\n\nQuestion:\nWhich of the following is not. true regarding myelopathy?\n\nOptions:\nA) Sensory loss of facial area\nB) Brisk jaw jerk\nC) Brisk pectoral jerk\nD) Urgency and incontin",
+    "ground_truth": "B",
+    "predicted": "A",
+    "scores": {
+      "A": 18.796875,
+      "B": 18.75,
+      "C": 18.3125,
+      "D": 18.578125
+    }
+  },
+  {
+    "index": 41,
+    "prompt": "You are a medical expert.\n\nQuestion:\nWhich of the following committees has recommended a 3-year bachelor degree in medical education for rural health service?\n\nOptions:\nA) High level expe group of uni",
+    "ground_truth": "A",
+    "predicted": "C",
+    "scores": {
+      "A": 19.375,
+      "B": 18.140625,
+      "C": 19.453125,
+      "D": 19.046875
+    }
+  },
+  {
+    "index": 42,
+    "prompt": "You are a medical expert.\n\nQuestion:\nSequential arrangement of fetal scans -\n\nOptions:\nA) Growth scan\nB) Triple marker\nC) Anomalous Scan and NT scan\nD) All\n\nAnswer with only A, B, C, or D.",
+    "ground_truth": "D",
+    "predicted": "C",
+    "scores": {
+      "A": 18.171875,
+      "B": 17.21875,
+      "C": 19.953125,
+      "D": 19.8125
+    }
+  },
+  {
+    "index": 43,
+    "prompt": "You are a medical expert.\n\nQuestion:\nWhich one of the following is a muscle splitting incision?\n\nOptions:\nA) Kocher's incision\nB) Rutherford-Morrison incision\nC) Pfannenstiel incision\nD) Lanz incision",
+    "ground_truth": "D",
+    "predicted": "B",
+    "scores": {
+      "A": 19.171875,
+      "B": 19.625,
+      "C": 19.625,
+      "D": 18.65625
+    }
+  },
+  {
+    "index": 46,
+    "prompt": "You are a medical expert.\n\nQuestion:\nWhich pa of brachial plexus do not give branches\n\nOptions:\nA) Root\nB) Division\nC) Cord\nD) Trunk\n\nAnswer with only A, B, C, or D.",
+    "ground_truth": "B",
+    "predicted": "C",
+    "scores": {
+      "A": 18.953125,
+      "B": 18.0625,
+      "C": 19.03125,
+      "D": 18.078125
+    }
+  },
+  {
+    "index": 47,
+    "prompt": "You are a medical expert.\n\nQuestion:\nIf the Rb gene phosphorylation is defective, which of the following will happen?\n\nOptions:\nA) Cell cycle will stop at GI phase\nB) Cell cycle will stop at G2 phase\n",
+    "ground_truth": "A",
+    "predicted": "B",
+    "scores": {
+      "A": 18.203125,
+      "B": 19.171875,
+      "C": 18.484375,
+      "D": 16.6875
+    }
+  },
+  {
+    "index": 48,
+    "prompt": "You are a medical expert.\n\nQuestion:\nCumulative index is:\n\nOptions:\nA) Russet's periodontal index\nB) Ramjford's periodontal index\nC) PMA (Massler and Schlour)\nD) Gingival index (Loe and Silness)\n\nAnsw",
+    "ground_truth": "C",
+    "predicted": "A",
+    "scores": {
+      "A": 19.03125,
+      "B": 19.015625,
+      "C": 18.703125,
+      "D": 18.3125
+    }
+  },
+  {
+    "index": 49,
+    "prompt": "You are a medical expert.\n\nQuestion:\nThe cells which will proliferate from top to bottom of villi are:\n\nOptions:\nA) Chief cells\nB) Goblet cells\nC) Paneth cells\nD) Parietal cells\n\nAnswer with only A, B",
+    "ground_truth": "C",
+    "predicted": "A",
+    "scores": {
+      "A": 19.765625,
+      "B": 18.53125,
+      "C": 19.359375,
+      "D": 19.03125
+    }
+  },
+  {
+    "index": 52,
+    "prompt": "You are a medical expert.\n\nQuestion:\nRetraction of mandible is achieved by:\n\nOptions:\nA) Lateral pterygoid\nB) Temporalis\nC) Medial pterygoid\nD) Masseter\n\nAnswer with only A, B, C, or D.",
+    "ground_truth": "B",
+    "predicted": "A",
+    "scores": {
+      "A": 19.78125,
+      "B": 18.046875,
+      "C": 19.328125,
+      "D": 17.03125
+    }
+  },
+  {
+    "index": 53,
+    "prompt": "You are a medical expert.\n\nQuestion:\nHow is modified shock index represented as?\n\nOptions:\nA) HR/MAP\nB) MAP/HR\nC) HR/SBP\nD) HR/DBP\n\nAnswer with only A, B, C, or D.",
+    "ground_truth": "A",
+    "predicted": "B",
+    "scores": {
+      "A": 18.765625,
+      "B": 19.484375,
+      "C": 18.8125,
+      "D": 17.453125
+    }
+  },
+  {
+    "index": 57,
+    "prompt": "You are a medical expert.\n\nQuestion:\nTracheal secretions should be suctioned for:\n\nOptions:\nA) 10-15 seconds\nB) 60 seconds\nC) 30 seconds\nD) 3 minutes\n\nAnswer with only A, B, C, or D.",
+    "ground_truth": "A",
+    "predicted": "C",
+    "scores": {
+      "A": 18.5625,
+      "B": 18.453125,
+      "C": 18.6875,
+      "D": 17.78125
+    }
+  },
+  {
+    "index": 58,
+    "prompt": "You are a medical expert.\n\nQuestion:\nA patient presents with carcinoma of the larynx involving the left false cords, left arytenoid and the left aryepiglottic folds with bilateral mobile true cords. T",
+    "ground_truth": "A",
+    "predicted": "C",
+    "scores": {
+      "A": 18.9375,
+      "B": 18.921875,
+      "C": 19.09375,
+      "D": 16.8125
+    }
+  },
+  {
+    "index": 59,
+    "prompt": "You are a medical expert.\n\nQuestion:\nWhich of the following lipoproteins does not move towards charged end in electrophoresis?\n\nOptions:\nA) VLDL\nB) LDL\nC) HDL\nD) Chylomicrons\n\nAnswer with only A, B, C",
+    "ground_truth": "D",
+    "predicted": "C",
+    "scores": {
+      "A": 18.75,
+      "B": 18.25,
+      "C": 19.640625,
+      "D": 18.296875
+    }
+  },
+  {
+    "index": 60,
+    "prompt": "You are a medical expert.\n\nQuestion:\nA 60 years old male presented with fever, chills and dysuria. Patient was hospitalized in emergency for 5 days. PSA level was 7.4. Next best step in this patient:\n",
+    "ground_truth": "D",
+    "predicted": "C",
+    "scores": {
+      "A": 18.125,
+      "B": 17.46875,
+      "C": 20.265625,
+      "D": 18.484375
+    }
+  },
+  {
+    "index": 61,
+    "prompt": "You are a medical expert.\n\nQuestion:\nName the structure marked with arrow\n\nOptions:\nA) Mitochondria\nB) Golgi bodies\nC) Secretory vesicles\nD) Rough Endoplasmic reticulum\n\nAnswer with only A, B, C, or D",
+    "ground_truth": "C",
+    "predicted": "D",
+    "scores": {
+      "A": 18.546875,
+      "B": 18.359375,
+      "C": 18.4375,
+      "D": 18.625
+    }
+  },
+  {
+    "index": 64,
+    "prompt": "You are a medical expert.\n\nQuestion:\nThe most common bone tumor that occurs in children is:\n\nOptions:\nA) Osteosarcoma\nB) Ewing's sarcoma\nC) Metastatic carcinoma\nD) Multiple myeloma\n\nAnswer with only A",
+    "ground_truth": "A",
+    "predicted": "B",
+    "scores": {
+      "A": 21.046875,
+      "B": 21.515625,
+      "C": 18.484375,
+      "D": 17.5
+    }
+  },
+  {
+    "index": 65,
+    "prompt": "You are a medical expert.\n\nQuestion:\nIn a couple for treatment of infeility from the last four years, female paner is normal. Male paner has 0.8 ml semen volume per ejaculate on two repeated samples a",
+    "ground_truth": "D",
+    "predicted": "C",
+    "scores": {
+      "A": 19.1875,
+      "B": 16.890625,
+      "C": 20.296875,
+      "D": 19.234375
+    }
+  },
+  {
+    "index": 67,
+    "prompt": "You are a medical expert.\n\nQuestion:\nWhich of the following statements is true regarding medical aboion?\n\nOptions:\nA) Ultrasound should be done in all cases\nB) If the patient has an IUCD in-situ, it d",
+    "ground_truth": "D",
+    "predicted": "B",
+    "scores": {
+      "A": 18.84375,
+      "B": 19.34375,
+      "C": 18.4375,
+      "D": 18.375
+    }
+  },
+  {
+    "index": 69,
+    "prompt": "You are a medical expert.\n\nQuestion:\nSD plasma destroys lipid enveloped virus. On SD plasma transfusion, which of the following infection is the likely possibility?\n\nOptions:\nA) HIV\nB) HAV\nC) HBV\nD) H",
+    "ground_truth": "B",
+    "predicted": "A",
+    "scores": {
+      "A": 20.078125,
+      "B": 19.578125,
+      "C": 18.21875,
+      "D": 17.8125
+    }
+  },
+  {
+    "index": 73,
+    "prompt": "You are a medical expert.\n\nQuestion:\nWhich of the following type of failure may occur, if the coefficient of thermal expansion of ceramic is much lower than that of metal?\n\nOptions:\nA) Cohesive failur",
+    "ground_truth": "B",
+    "predicted": "D",
+    "scores": {
+      "A": 18.234375,
+      "B": 19.34375,
+      "C": 18.890625,
+      "D": 19.578125
+    }
+  },
+  {
+    "index": 74,
+    "prompt": "You are a medical expert.\n\nQuestion:\nAnti monsoon curve seen in :\n\nOptions:\nA) Premolar\nB) Molar\nC) Anterior\nD) All of the above.\n\nAnswer with only A, B, C, or D.",
+    "ground_truth": "D",
+    "predicted": "B",
+    "scores": {
+      "A": 18.34375,
+      "B": 18.421875,
+      "C": 17.9375,
+      "D": 17.40625
+    }
+  },
+  {
+    "index": 75,
+    "prompt": "You are a medical expert.\n\nQuestion:\nA 10 years old child has lytic lesions in upper femur, the differential diagnosis can be all except :\n\nOptions:\nA) Plasmacytoma\nB) Browns tumour\nC) Metastasis\nD) H",
+    "ground_truth": "A",
+    "predicted": "C",
+    "scores": {
+      "A": 19.40625,
+      "B": 18.5,
+      "C": 20.171875,
+      "D": 17.859375
+    }
+  },
+  {
+    "index": 76,
+    "prompt": "You are a medical expert.\n\nQuestion:\nDuring periradicular surgery bone is removed with?\n\nOptions:\nA) Round burr\nB) Double inverted cone burr\nC) Fissure burr\nD) Taper Burr\n\nAnswer with only A, B, C, or",
+    "ground_truth": "A",
+    "predicted": "B",
+    "scores": {
+      "A": 18.609375,
+      "B": 19.921875,
+      "C": 18.640625,
+      "D": 18.9375
+    }
+  },
+  {
+    "index": 77,
+    "prompt": "You are a medical expert.\n\nQuestion:\nThe primary function of the dental pulp is:\n\nOptions:\nA) Nutritive\nB) Production of dentin\nC) Production of enamel\nD) Vascular supply to the teeth\n\nAnswer with onl",
+    "ground_truth": "B",
+    "predicted": "A",
+    "scores": {
+      "A": 20.171875,
+      "B": 19.59375,
+      "C": 16.46875,
+      "D": 18.859375
+    }
+  },
+  {
+    "index": 79,
+    "prompt": "You are a medical expert.\n\nQuestion:\nChild of Vasanthi was weaned from breast milk on the 5th day and was given sugarcane juice the child developed hypoglycemia and hepatomegaly biochemical examinatio",
+    "ground_truth": "B",
+    "predicted": "C",
+    "scores": {
+      "A": 18.703125,
+      "B": 18.84375,
+      "C": 21.09375,
+      "D": 17.609375
+    }
+  },
+  {
+    "index": 84,
+    "prompt": "You are a medical expert.\n\nQuestion:\nReciprocal arm taper in\n\nOptions:\nA) 1 dimension\nB) 2 dimension\nC) 3 dimension\nD) Not tapered\n\nAnswer with only A, B, C, or D.",
+    "ground_truth": "A",
+    "predicted": "C",
+    "scores": {
+      "A": 18.5625,
+      "B": 19.265625,
+      "C": 19.359375,
+      "D": 16.6875
+    }
+  },
+  {
+    "index": 85,
+    "prompt": "You are a medical expert.\n\nQuestion:\nBluegrass appliance is used to treat:\n\nOptions:\nA) Thumb sucking.\nB) Tongue thrusting.\nC) Both\nD) Mouth breathing.\n\nAnswer with only A, B, C, or D.",
+    "ground_truth": "C",
+    "predicted": "A",
+    "scores": {
+      "A": 19.421875,
+      "B": 18.453125,
+      "C": 19.25,
+      "D": 17.578125
+    }
+  },
+  {
+    "index": 93,
+    "prompt": "You are a medical expert.\n\nQuestion:\nIncrease in height of mandible with increase in interdental spaces in elderly man\n\nOptions:\nA) Hyperpituitarism\nB) Hyperthyroidism\nC) Hypopituitarism\nD) Hyperparat",
+    "ground_truth": "A",
+    "predicted": "D",
+    "scores": {
+      "A": 18.453125,
+      "B": 18.59375,
+      "C": 19.1875,
+      "D": 20.421875
+    }
+  },
+  {
+    "index": 99,
+    "prompt": "You are a medical expert.\n\nQuestion:\nBiofilm forming bacteria causes antimicrobial resist-ance by all of the following except:\n\nOptions:\nA) Mechanical barrier\nB) Increased excretion of antibiotics\nC) ",
+    "ground_truth": "D",
+    "predicted": "B",
+    "scores": {
+      "A": 18.859375,
+      "B": 20.78125,
+      "C": 18.5625,
+      "D": 17.46875
+    }
+  },
+  {
+    "index": 101,
+    "prompt": "You are a medical expert.\n\nQuestion:\nWhich facial bone is most prone to fracture?\n\nOptions:\nA) Mandible\nB) Nasal\nC) Zygoma\nD) Frontal\n\nAnswer with only A, B, C, or D.",
+    "ground_truth": "B",
+    "predicted": "A",
+    "scores": {
+      "A": 20.078125,
+      "B": 19.59375,
+      "C": 19.890625,
+      "D": 19.90625
+    }
+  },
+  {
+    "index": 102,
+    "prompt": "You are a medical expert.\n\nQuestion:\nTo check objective pain response, which is best used method\n\nOptions:\nA) Facial pain scale\nB) Knee jerk reflex\nC) H - Reflex\nD) R III Reflex\n\nAnswer with only A, B",
+    "ground_truth": "A",
+    "predicted": "B",
+    "scores": {
+      "A": 19.234375,
+      "B": 19.765625,
+      "C": 18.359375,
+      "D": 17.96875
+    }
+  },
+  {
+    "index": 103,
+    "prompt": "You are a medical expert.\n\nQuestion:\nA one year old child, who is earlier normal, is suffering from copious nasal discharge, coarse facial features, large tongue, bulging head and flattened nose. He i",
+    "ground_truth": "D",
+    "predicted": "B",
+    "scores": {
+      "A": 19.640625,
+      "B": 22.984375,
+      "C": 17.375,
+      "D": 19.4375
+    }
+  },
+  {
+    "index": 104,
+    "prompt": "You are a medical expert.\n\nQuestion:\nThe resolution of IOPA is about:\n\nOptions:\nA) 10 Lp/mm\nB) 16 Lp/mm\nC) 28 Lp/mm\nD) 30 Lp/mm\n\nAnswer with only A, B, C, or D.",
+    "ground_truth": "B",
+    "predicted": "C",
+    "scores": {
+      "A": 18.5,
+      "B": 18.8125,
+      "C": 19.03125,
+      "D": 18.5
+    }
+  },
+  {
+    "index": 107,
+    "prompt": "You are a medical expert.\n\nQuestion:\nIn Xerostomia the salivary pH is:\n\nOptions:\nA) Unaffected\nB) Low\nC) High\nD) increased in morning & decreases in day\n\nAnswer with only A, B, C, or D.",
+    "ground_truth": "B",
+    "predicted": "C",
+    "scores": {
+      "A": 17.71875,
+      "B": 18.375,
+      "C": 18.984375,
+      "D": 18.0625
+    }
+  },
+  {
+    "index": 108,
+    "prompt": "You are a medical expert.\n\nQuestion:\nWhich of the following is not true about stamp cusp?\n\nOptions:\nA) Maintain vertical height of face\nB) Facial incline might contact in MI\nC) Sharp cusps and promine",
+    "ground_truth": "C",
+    "predicted": "D",
+    "scores": {
+      "A": 17.890625,
+      "B": 18.15625,
+      "C": 18.1875,
+      "D": 18.6875
+    }
+  },
+  {
+    "index": 109,
+    "prompt": "You are a medical expert.\n\nQuestion:\nSugar restricted to diet was beneficial in presence of unfavorable hygiene was from which study?\n\nOptions:\nA) Hopewood\nB) Experimental\nC) Vipeholm\nD) Turku\n\nAnswer",
+    "ground_truth": "A",
+    "predicted": "C",
+    "scores": {
+      "A": 18.65625,
+      "B": 18.421875,
+      "C": 19.234375,
+      "D": 17.609375
+    }
+  },
+  {
+    "index": 110,
+    "prompt": "You are a medical expert.\n\nQuestion:\nAlginate at 20 degrees, the gel is formed in\n\nOptions:\nA) 3-4 mins.\nB) 6-8 mins.\nC) 15-16 mins.\nD) 1-2 min.\n\nAnswer with only A, B, C, or D.",
+    "ground_truth": "A",
+    "predicted": "C",
+    "scores": {
+      "A": 18.3125,
+      "B": 18.578125,
+      "C": 18.625,
+      "D": 17.890625
+    }
+  },
+  {
+    "index": 111,
+    "prompt": "You are a medical expert.\n\nQuestion:\nMost common tumor of lacrimal gland:\n\nOptions:\nA) Trans-scaphoid perilunate fracture\nB) Scaphoid fracture\nC) Distal radius fracture\nD) Hamate fracture\n\nAnswer with",
+    "ground_truth": "D",
+    "predicted": "A",
+    "scores": {
+      "A": 20.09375,
+      "B": 18.59375,
+      "C": 19.15625,
+      "D": 17.6875
+    }
+  },
+  {
+    "index": 113,
+    "prompt": "You are a medical expert.\n\nQuestion:\nTopical administration of I% Pilocarpine failed to produce pupillary constriction in a patient who had a large, dilated pupil What should be the most probable reas",
+    "ground_truth": "C",
+    "predicted": "A",
+    "scores": {
+      "A": 19.703125,
+      "B": 18.15625,
+      "C": 19.359375,
+      "D": 18.984375
+    }
+  },
+  {
+    "index": 115,
+    "prompt": "You are a medical expert.\n\nQuestion:\nArtery palpable at the anterior border of the masseter is :\n\nOptions:\nA) Superficial temporal artery\nB) Facial artery\nC) Lingual artery\nD) Maxillary artery\n\nAnswer",
+    "ground_truth": "B",
+    "predicted": "A",
+    "scores": {
+      "A": 19.640625,
+      "B": 19.4375,
+      "C": 18.578125,
+      "D": 19.078125
+    }
+  },
+  {
+    "index": 117,
+    "prompt": "You are a medical expert.\n\nQuestion:\nAbsorption of which of the following drugs is increased after a fatty meal?\n\nOptions:\nA) Amphotericin B\nB) Griseofulvin\nC) Ampicillin\nD) Aspirin\n\nAnswer with only ",
+    "ground_truth": "B",
+    "predicted": "D",
+    "scores": {
+      "A": 19.40625,
+      "B": 19.515625,
+      "C": 19.484375,
+      "D": 19.671875
+    }
+  },
+  {
+    "index": 118,
+    "prompt": "You are a medical expert.\n\nQuestion:\nWhat is the basis of behavior shaping:\n\nOptions:\nA) Stimulus response theory\nB) Social learning principle.\nC) Hierarchy of needs\nD) None of the above.\n\nAnswer with",
+    "ground_truth": "A",
+    "predicted": "B",
+    "scores": {
+      "A": 19.3125,
+      "B": 22.21875,
+      "C": 17.6875,
+      "D": 18.015625
+    }
+  },
+  {
+    "index": 122,
+    "prompt": "You are a medical expert.\n\nQuestion:\nWhich primary tooth resemble premolar\n\nOptions:\nA) Upper 1st molar\nB) Lower 1st molar\nC) Upper 2nd molar\nD) Lower 2nd molar\n\nAnswer with only A, B, C, or D.",
+    "ground_truth": "A",
+    "predicted": "B",
+    "scores": {
+      "A": 18.546875,
+      "B": 18.96875,
+      "C": 18.5,
+      "D": 18.46875
+    }
+  },
+  {
+    "index": 126,
+    "prompt": "You are a medical expert.\n\nQuestion:\nIn case of Fracture of mandible; alveolar border experiences which force\n\nOptions:\nA) Tension\nB) Compression\nC) Torsion\nD) Rotation\n\nAnswer with only A, B, C, or D",
+    "ground_truth": "A",
+    "predicted": "B",
+    "scores": {
+      "A": 19.765625,
+      "B": 20.0625,
+      "C": 17.953125,
+      "D": 17.015625
+    }
+  },
+  {
+    "index": 129,
+    "prompt": "You are a medical expert.\n\nQuestion:\nPre-carve burnishing is useful for all except:\n\nOptions:\nA) Bring further excess mercury to surface\nB) Increase surface hardness\nC) Decrease number and size of voi",
+    "ground_truth": "B",
+    "predicted": "D",
+    "scores": {
+      "A": 17.90625,
+      "B": 17.828125,
+      "C": 17.734375,
+      "D": 18.828125
+    }
+  },
+  {
+    "index": 130,
+    "prompt": "You are a medical expert.\n\nQuestion:\nA neonate is being investigated for jaundice. A liver biopsy shows features of a \"Giant Cell/Neonatal hepatitis\". Which one of the following conditions usually res",
+    "ground_truth": "C",
+    "predicted": "D",
+    "scores": {
+      "A": 18.59375,
+      "B": 18.03125,
+      "C": 20.1875,
+      "D": 20.234375
+    }
+  },
+  {
+    "index": 135,
+    "prompt": "You are a medical expert.\n\nQuestion:\nReplacing amino acid will not change its functions\n\nOptions:\nA) Glutamine to Asparagine\nB) Aspaate and Glutamate\nC) Alanine to tryptophan\nD) None of these\n\nAnswer ",
+    "ground_truth": "A",
+    "predicted": "D",
+    "scores": {
+      "A": 18.84375,
+      "B": 19.015625,
+      "C": 18.6875,
+      "D": 19.109375
+    }
+  },
+  {
+    "index": 138,
+    "prompt": "You are a medical expert.\n\nQuestion:\nA 59-year-old female presents with gingival condition punched out crater-like depression covered with membrane which can be pulled off painlessly?\n\nOptions:\nA) Dip",
+    "ground_truth": "C",
+    "predicted": "A",
+    "scores": {
+      "A": 19.890625,
+      "B": 18.59375,
+      "C": 19.5625,
+      "D": 19.0625
+    }
+  },
+  {
+    "index": 141,
+    "prompt": "You are a medical expert.\n\nQuestion:\nWhich of the following exists as yeast at 37deg and hyphae at 25deg?\n\nOptions:\nA) Histoplasma capsulatum\nB) Sporothrix globosa\nC) Candida albicans\nD) Cryptococcus ",
+    "ground_truth": "A",
+    "predicted": "C",
+    "scores": {
+      "A": 18.6875,
+      "B": 18.1875,
+      "C": 22.234375,
+      "D": 18.609375
+    }
+  },
+  {
+    "index": 143,
+    "prompt": "You are a medical expert.\n\nQuestion:\nThe number of dental caries cases reported during last 10 years are given below 250, 320, 190, 300, 5000, 100, 260, 350, 320 and 160. The epidemiologist wants to f",
+    "ground_truth": "C",
+    "predicted": "A",
+    "scores": {
+      "A": 19.671875,
+      "B": 18.71875,
+      "C": 19.53125,
+      "D": 19.015625
+    }
+  },
+  {
+    "index": 145,
+    "prompt": "You are a medical expert.\n\nQuestion:\nWhich is the ligand for receptors present in liver for uptake of LDL?\n\nOptions:\nA) Apo B-100\nB) Apo B-48\nC) Apo E and Apo B-100\nD) Apo A-I\n\nAnswer with only A, B, ",
+    "ground_truth": "A",
+    "predicted": "C",
+    "scores": {
+      "A": 19.09375,
+      "B": 18.703125,
+      "C": 20.203125,
+      "D": 17.671875
+    }
+  },
+  {
+    "index": 147,
+    "prompt": "You are a medical expert.\n\nQuestion:\nTeeth that erupt in 30 days of birth\n\nOptions:\nA) Neonatal teeth\nB) Natal teeth\nC) Premature teeth\nD) None\n\nAnswer with only A, B, C, or D.",
+    "ground_truth": "A",
+    "predicted": "B",
+    "scores": {
+      "A": 19.890625,
+      "B": 20.09375,
+      "C": 17.796875,
+      "D": 17.453125
+    }
+  },
+  {
+    "index": 148,
+    "prompt": "You are a medical expert.\n\nQuestion:\nArrange the following in the sequence of closure :\n\nOptions:\nA) Umbilical Aery\nB) Umbilical Vein\nC) Ductus venosus and Foramen ovale\nD) All\n\nAnswer with only A, B,",
+    "ground_truth": "D",
+    "predicted": "C",
+    "scores": {
+      "A": 18.421875,
+      "B": 18.890625,
+      "C": 18.9375,
+      "D": 18.4375
+    }
+  },
+  {
+    "index": 149,
+    "prompt": "You are a medical expert.\n\nQuestion:\nDrug adveisement letter is a necessary component of each drug formulation and contains various information about the drug like drug dosing, frequency and half-life",
+    "ground_truth": "B",
+    "predicted": "A",
+    "scores": {
+      "A": 19.265625,
+      "B": 18.859375,
+      "C": 18.96875,
+      "D": 19.1875
+    }
+  },
+  {
+    "index": 150,
+    "prompt": "You are a medical expert.\n\nQuestion:\nIn a patient with fresh blow out fracture of the orbit, best immediate management is\n\nOptions:\nA) Wait & watch\nB) Antral pack\nC) Titanium Mesh\nD) Glass bead mesh\n\n",
+    "ground_truth": "A",
+    "predicted": "B",
+    "scores": {
+      "A": 19.515625,
+      "B": 19.90625,
+      "C": 18.0,
+      "D": 18.09375
+    }
+  },
+  {
+    "index": 152,
+    "prompt": "You are a medical expert.\n\nQuestion:\nKeyhole-shaped visual field defect is seen in lesion involving which of the following regions?\n\nOptions:\nA) Optic disk\nB) Optic chiasma\nC) Lateral geniculate body\n",
+    "ground_truth": "C",
+    "predicted": "B",
+    "scores": {
+      "A": 19.15625,
+      "B": 20.078125,
+      "C": 18.90625,
+      "D": 18.4375
+    }
+  },
+  {
+    "index": 156,
+    "prompt": "You are a medical expert.\n\nQuestion:\nGuiding planes are:\n\nOptions:\nA) Located adjacent to the edentulous area\nB) Located far anterior to the edentulous area\nC) Helps in the stability of the denture\nD)",
+    "ground_truth": "A",
+    "predicted": "C",
+    "scores": {
+      "A": 18.640625,
+      "B": 18.25,
+      "C": 19.140625,
+      "D": 18.921875
+    }
+  },
+  {
+    "index": 160,
+    "prompt": "You are a medical expert.\n\nQuestion:\nHow much hone can be stretched at a time before it fractures:\n\nOptions:\nA) 1%\nB) 2%\nC) 6%\nD) 8%\n\nAnswer with only A, B, C, or D.",
+    "ground_truth": "B",
+    "predicted": "C",
+    "scores": {
+      "A": 18.859375,
+      "B": 18.796875,
+      "C": 19.234375,
+      "D": 18.734375
+    }
+  },
+  {
+    "index": 162,
+    "prompt": "You are a medical expert.\n\nQuestion:\nGutta Percha can effectively be sterilized by?\n\nOptions:\nA) Hot salt sterilizer\nB) Chemical solutions\nC) Autoclaving\nD) Dry heat\n\nAnswer with only A, B, C, or D.",
+    "ground_truth": "B",
+    "predicted": "C",
+    "scores": {
+      "A": 19.140625,
+      "B": 18.46875,
+      "C": 19.765625,
+      "D": 18.5625
+    }
+  },
+  {
+    "index": 163,
+    "prompt": "You are a medical expert.\n\nQuestion:\nWhich of these conditions  does not require SABE prophylaxis\n\nOptions:\nA) MR\nB) ASD\nC) MS\nD) CABG\n\nAnswer with only A, B, C, or D.",
+    "ground_truth": "D",
+    "predicted": "B",
+    "scores": {
+      "A": 18.046875,
+      "B": 18.40625,
+      "C": 18.09375,
+      "D": 17.765625
+    }
+  },
+  {
+    "index": 165,
+    "prompt": "You are a medical expert.\n\nQuestion:\nThis direction of force can cause:\n\nOptions:\nA) Reduce overbite\nB) Worsen open bite\nC) Both\nD) None\n\nAnswer with only A, B, C, or D.",
+    "ground_truth": "C",
+    "predicted": "B",
+    "scores": {
+      "A": 18.40625,
+      "B": 19.265625,
+      "C": 18.34375,
+      "D": 17.15625
+    }
+  },
+  {
+    "index": 167,
+    "prompt": "You are a medical expert.\n\nQuestion:\nPatient with PPF transfusion complaint of breathing difficulty, tachycardic, tachypnia, Had Batwing sign present in X-ray. What will be the possible reason?\n\nOptio",
+    "ground_truth": "B",
+    "predicted": "A",
+    "scores": {
+      "A": 21.078125,
+      "B": 18.6875,
+      "C": 17.875,
+      "D": 16.953125
+    }
+  },
+  {
+    "index": 168,
+    "prompt": "You are a medical expert.\n\nQuestion:\nWhich of these is not a theory of TMJ ankylosis?\n\nOptions:\nA) Calcification in the soft tissues around the joint space\nB) Synovial fluid attracting calcium ions\nC)",
+    "ground_truth": "B",
+    "predicted": "C",
+    "scores": {
+      "A": 18.09375,
+      "B": 18.265625,
+      "C": 19.28125,
+      "D": 19.28125
+    }
+  },
+  {
+    "index": 169,
+    "prompt": "You are a medical expert.\n\nQuestion:\nFingerprinting (FINDER) involves recording prints of 8 fingers. Which finger pair is excluded?\n\nOptions:\nA) Ring finger\nB) Thumb\nC) Little finger\nD) Middle finger\n",
+    "ground_truth": "C",
+    "predicted": "D",
+    "scores": {
+      "A": 18.265625,
+      "B": 19.0,
+      "C": 18.65625,
+      "D": 19.046875
+    }
+  },
+  {
+    "index": 170,
+    "prompt": "You are a medical expert.\n\nQuestion:\nImpression compound is characterized by all the following except:\n\nOptions:\nA) Warps at room temperature\nB) Is a thermoset material\nC) Shows increased flow when kn",
+    "ground_truth": "B",
+    "predicted": "D",
+    "scores": {
+      "A": 18.09375,
+      "B": 18.265625,
+      "C": 17.8125,
+      "D": 18.4375
+    }
+  },
+  {
+    "index": 172,
+    "prompt": "You are a medical expert.\n\nQuestion:\nWhat is common in class I cavity preparation for amalgam and gold inlay?\n\nOptions:\nA) Buccolingually divergent walls\nB) Mesiodistally divergent walls\nC) Maximum de",
+    "ground_truth": "B",
+    "predicted": "D",
+    "scores": {
+      "A": 19.140625,
+      "B": 18.734375,
+      "C": 18.71875,
+      "D": 19.421875
+    }
+  },
+  {
+    "index": 174,
+    "prompt": "You are a medical expert.\n\nQuestion:\nEndocrine glands that are not influenced by the pituitary gland include the:\n\nOptions:\nA) Thyroid gland, testes, and adrenal medulla\nB) Adrenal medulla, parathyroi",
+    "ground_truth": "B",
+    "predicted": "C",
+    "scores": {
+      "A": 18.515625,
+      "B": 18.703125,
+      "C": 18.9375,
+      "D": 18.796875
+    }
+  },
+  {
+    "index": 175,
+    "prompt": "You are a medical expert.\n\nQuestion:\nRooting reflex also known as search reflex disappears:\n\nOptions:\nA) 2 month\nB) 3 month\nC) 4 month\nD) 5 month\n\nAnswer with only A, B, C, or D.",
+    "ground_truth": "C",
+    "predicted": "B",
+    "scores": {
+      "A": 18.734375,
+      "B": 19.03125,
+      "C": 18.984375,
+      "D": 17.890625
+    }
+  },
+  {
+    "index": 176,
+    "prompt": "You are a medical expert.\n\nQuestion:\nMigratory motor complexes in the gut reappear after intervals of:\n\nOptions:\nA) 60 minutes\nB) 90 minutes\nC) 120 minutes\nD) 150 minutes\n\nAnswer with only A, B, C, or",
+    "ground_truth": "B",
+    "predicted": "C",
+    "scores": {
+      "A": 18.703125,
+      "B": 18.890625,
+      "C": 19.03125,
+      "D": 18.265625
+    }
+  },
+  {
+    "index": 179,
+    "prompt": "You are a medical expert.\n\nQuestion:\nAll these are Included In active tissue engineering, except\n\nOptions:\nA) Antigens fibroblasts\nB) Bilayered cell therapy\nC) Enamel matrix derivative\nD) Acellular de",
+    "ground_truth": "D",
+    "predicted": "A",
+    "scores": {
+      "A": 19.1875,
+      "B": 18.53125,
+      "C": 19.140625,
+      "D": 18.3125
+    }
+  },
+  {
+    "index": 180,
+    "prompt": "You are a medical expert.\n\nQuestion:\nFor which of the following is PPV-23 is most beneficial:\n\nOptions:\nA) Cystic fibrosis patient\nB) Sickle cell anemia patient\nC) Patient with recurrent rhinitis and ",
+    "ground_truth": "B",
+    "predicted": "C",
+    "scores": {
+      "A": 18.453125,
+      "B": 18.859375,
+      "C": 20.59375,
+      "D": 18.921875
+    }
+  },
+  {
+    "index": 182,
+    "prompt": "You are a medical expert.\n\nQuestion:\nMost common mediastinal tumor:\n\nOptions:\nA) Neurogenic tumor\nB) Thymoma\nC) Lymphoma\nD) Bronchogenic cyst\n\nAnswer with only A, B, C, or D.",
+    "ground_truth": "A",
+    "predicted": "C",
+    "scores": {
+      "A": 19.15625,
+      "B": 20.28125,
+      "C": 20.34375,
+      "D": 16.359375
+    }
+  },
+  {
+    "index": 183,
+    "prompt": "You are a medical expert.\n\nQuestion:\nAll are the branches of ECA that supply nasal septum except:\n\nOptions:\nA) Anterior ethmoidal aery\nB) Sphenopalatine aery\nC) Facial aery\nD) Superior labial aery\n\nAn",
+    "ground_truth": "A",
+    "predicted": "D",
+    "scores": {
+      "A": 18.171875,
+      "B": 18.515625,
+      "C": 19.046875,
+      "D": 19.40625
+    }
+  },
+  {
+    "index": 186,
+    "prompt": "You are a medical expert.\n\nQuestion:\nCYP50 inhibition is least by:\n\nOptions:\nA) Pantoprazole\nB) Rabeprazole\nC) Lansoprazole\nD) Omeprazole\n\nAnswer with only A, B, C, or D.",
+    "ground_truth": "B",
+    "predicted": "A",
+    "scores": {
+      "A": 19.015625,
+      "B": 18.765625,
+      "C": 18.546875,
+      "D": 18.15625
+    }
+  },
+  {
+    "index": 194,
+    "prompt": "You are a medical expert.\n\nQuestion:\nSpeech problems in cleft palate patients are due to\n\nOptions:\nA) Lisping of tongue\nB) Inability of soft palate to stop air to go into nasopharynx\nC) Inability of l",
+    "ground_truth": "B",
+    "predicted": "D",
+    "scores": {
+      "A": 18.15625,
+      "B": 20.015625,
+      "C": 17.34375,
+      "D": 21.421875
+    }
+  },
+  {
+    "index": 195,
+    "prompt": "You are a medical expert.\n\nQuestion:\nAccording to the WHO definition of hearing loss, what is the value to classify as profound hearing loss?\n\nOptions:\nA) 61-71 dB\nB) >81 dB\nC) >91 dB\nD) >101 dB\n\nAnsw",
+    "ground_truth": "B",
+    "predicted": "D",
+    "scores": {
+      "A": 17.921875,
+      "B": 19.859375,
+      "C": 19.34375,
+      "D": 19.875
+    }
+  },
+  {
+    "index": 197,
+    "prompt": "You are a medical expert.\n\nQuestion:\nThe necrotising pressure areas, undergoing bone resorption and endosteal bone formation\n\nOptions:\nA) Juvenile periodontitis\nB) Occlusal trauma\nC) Chronic suppurati",
+    "ground_truth": "B",
+    "predicted": "C",
+    "scores": {
+      "A": 18.796875,
+      "B": 19.390625,
+      "C": 19.484375,
+      "D": 18.4375
+    }
+  },
+  {
+    "index": 198,
+    "prompt": "You are a medical expert.\n\nQuestion:\nCLED is better medium than MacConkey medium for processing of urine samples\n\nOptions:\nA) It differentiate LF from NLF Bacteria\nB) Prevents swarming of proteus\nC) I",
+    "ground_truth": "D",
+    "predicted": "A",
+    "scores": {
+      "A": 19.34375,
+      "B": 19.015625,
+      "C": 17.84375,
+      "D": 18.53125
+    }
+  },
+  {
+    "index": 200,
+    "prompt": "You are a medical expert.\n\nQuestion:\nMost effective method of assessing breathing is by measuring:\n\nOptions:\nA) Tidal volume\nB) Respiratory rate\nC) Alveolar ventilation\nD) FEV 1\n\nAnswer with only A, B",
+    "ground_truth": "D",
+    "predicted": "B",
+    "scores": {
+      "A": 18.84375,
+      "B": 19.671875,
+      "C": 18.96875,
+      "D": 17.453125
+    }
+  },
+  {
+    "index": 201,
+    "prompt": "You are a medical expert.\n\nQuestion:\nMajor aim of phase 1 clinical trials is:\n\nOptions:\nA) Safety\nB) Efficacy\nC) Dose\nD) Pharmacokinetics\n\nAnswer with only A, B, C, or D.",
+    "ground_truth": "C",
+    "predicted": "A",
+    "scores": {
+      "A": 21.734375,
+      "B": 17.171875,
+      "C": 19.921875,
+      "D": 20.515625
+    }
+  },
+  {
+    "index": 203,
+    "prompt": "You are a medical expert.\n\nQuestion:\nWhich of the following defines the pressure in the vascular system in the absence of blood flow? (Asked twice)\n\nOptions:\nA) Pulse pressure\nB) Critical closing pres",
+    "ground_truth": "C",
+    "predicted": "B",
+    "scores": {
+      "A": 17.765625,
+      "B": 20.3125,
+      "C": 19.578125,
+      "D": 18.140625
+    }
+  }
+]

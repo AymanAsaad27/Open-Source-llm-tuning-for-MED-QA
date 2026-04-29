@@ -1,0 +1,66 @@
+{
+  "ft_wins": [
+    {
+      "prompt": "You are a medical expert.\n\nQuestion:\nWhich of the following is not true about glomerular capillaries')\n\nOptions:\nA) The oncotic pressure of the fluid leaving the capillaries is less than that of fluid entering it\nB) Glucose concentration in the capillaries is the same as that in glomerular filtrate\nC) Constriction of afferent aeriole decreases the blood flow to the glomerulas\nD) Hematocrit of the fluid leaving the capillaries is less than that of the fluid entering it\n\nAnswer with only A, B, C, or D.",
+      "answer": "A"
+    },
+    {
+      "prompt": "You are a medical expert.\n\nQuestion:\nIn a study, two groups of newborns are checked for their weights based on whether their mothers received food supplements or not. The appropriate test which can be used for comparing the data is:\n\nOptions:\nA) Chi square test\nB) Paired T-test\nC) Student's T-test\nD) Fischer exact test\n\nAnswer with only A, B, C, or D.",
+      "answer": "C"
+    },
+    {
+      "prompt": "You are a medical expert.\n\nQuestion:\nIn a child with active liver failure, the most important prognosis factor for death is \u2013\n\nOptions:\nA) Increasing transaminases\nB) Increasing bilirubin\nC) Increasing prothrombin time\nD) Gram (\u2013)ve sepsis\n\nAnswer with only A, B, C, or D.",
+      "answer": "D"
+    },
+    {
+      "prompt": "You are a medical expert.\n\nQuestion:\nA patient went into shock immediately after normal delivery, likely cause:\n\nOptions:\nA) Amniotic fluid embolism\nB) PPH\nC) Uterine inversion\nD) Eclampsia\n\nAnswer with only A, B, C, or D.",
+      "answer": "C"
+    },
+    {
+      "prompt": "You are a medical expert.\n\nQuestion:\nA patient presented with flat topped violaceous papules, thinning of nails and onycholysis. What is the microscopic finding observed in this patient?\n\nOptions:\nA) Prominent necrotic cell\nB) Suprabasal split\nC) Basal cell degeneration\nD) Acantholysis\n\nAnswer with only A, B, C, or D.",
+      "answer": "C"
+    },
+    {
+      "prompt": "You are a medical expert.\n\nQuestion:\nWhich of the following blade angle is appropriate for scaling and root planing\n\nOptions:\nA) A\nB) B\nC) C\nD) D\n\nAnswer with only A, B, C, or D.",
+      "answer": "B"
+    },
+    {
+      "prompt": "You are a medical expert.\n\nQuestion:\nWhich pa of brachial plexus do not give branches\n\nOptions:\nA) Root\nB) Division\nC) Cord\nD) Trunk\n\nAnswer with only A, B, C, or D.",
+      "answer": "B"
+    },
+    {
+      "prompt": "You are a medical expert.\n\nQuestion:\nThe cells which will proliferate from top to bottom of villi are:\n\nOptions:\nA) Chief cells\nB) Goblet cells\nC) Paneth cells\nD) Parietal cells\n\nAnswer with only A, B, C, or D.",
+      "answer": "C"
+    },
+    {
+      "prompt": "You are a medical expert.\n\nQuestion:\nName the structure marked with arrow\n\nOptions:\nA) Mitochondria\nB) Golgi bodies\nC) Secretory vesicles\nD) Rough Endoplasmic reticulum\n\nAnswer with only A, B, C, or D.",
+      "answer": "C"
+    },
+    {
+      "prompt": "You are a medical expert.\n\nQuestion:\nIron is present in all, EXCEPT\n\nOptions:\nA) Myoglobin\nB) Cytochrome\nC) Catalase\nD) Pyruvate kinase\n\nAnswer with only A, B, C, or D.",
+      "answer": "D"
+    }
+  ],
+  "both_right": [
+    {
+      "prompt": "You are a medical expert.\n\nQuestion:\nWhich of the following is not true for myelinated nerve fibers:\n\nOptions:\nA) Impulse through myelinated fibers is slower than non-myelinated fibers\nB) Membrane currents are generated at nodes of Ranvier\nC) Saltatory conduction of impulses is seen\nD) Local anesthesia is effective only when the nerve is not covered by myelin sheath\n\nAnswer with only A, B, C, or D.",
+      "answer": "A"
+    },
+    {
+      "prompt": "You are a medical expert.\n\nQuestion:\nAxonal transport is:\n\nOptions:\nA) Antegrade\nB) Retrograde\nC) Antegrade and retrograde\nD) None\n\nAnswer with only A, B, C, or D.",
+      "answer": "C"
+    },
+    {
+      "prompt": "You are a medical expert.\n\nQuestion:\nLow insulin to glucagon ratio is seen in all of these except:\n\nOptions:\nA) Glycogen synthesis\nB) Glycogen breakdown\nC) Gluconeogenesis\nD) Ketogenesis\n\nAnswer with only A, B, C, or D.",
+      "answer": "A"
+    },
+    {
+      "prompt": "You are a medical expert.\n\nQuestion:\nWhich of the following statements is true regarding H I N1 Influenza?\n\nOptions:\nA) Pregnant woman with sore throat can be staed immediately on oseltamivir without diagnostic testing under category B\nB) People on long-term steroids cannot receive Os-eltam ivir\nC) Category B concerns with low risk cases\nD) Category B patients have to undergo immediate testing\n\nAnswer with only A, B, C, or D.",
+      "answer": "A"
+    },
+    {
+      "prompt": "You are a medical expert.\n\nQuestion:\nWhich of the following are not a branch of external carotid Aery in Kiesselbach's plexus.\n\nOptions:\nA) Sphenopalatine aery\nB) Anterior ethmoidal aery\nC) Greater palatine aery\nD) Septal branch of superior labial aery\n\nAnswer with only A, B, C, or D.",
+      "answer": "B"
+    }
+  ]
+}

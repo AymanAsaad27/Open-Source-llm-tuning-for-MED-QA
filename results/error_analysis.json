@@ -1,0 +1,178 @@
+{
+  "Mistral-7B SFT": {
+    "model": "Mistral-7B SFT",
+    "total": 500,
+    "correct": 244,
+    "accuracy": 0.488,
+    "error_breakdown": {
+      "knowledge_gap": 186,
+      "overconfident_error": 20,
+      "near_miss": 50,
+      "fine_tuning_regression": 0
+    },
+    "calibration": {
+      "avg_confidence_when_correct": 0.6118,
+      "avg_confidence_when_wrong": 0.4591,
+      "calibration_gap": 0.1527
+    },
+    "error_examples": {
+      "knowledge_gap": [
+        {
+          "question": "You are a medical expert.\n\nQuestion:\nWhich of the following is not true about glomerular capillaries')\n\nOptions:\nA) The oncotic pressure of the fluid ",
+          "gold": "A",
+          "pred": "B",
+          "confidence": 0.307,
+          "conf_correct": 0.279
+        },
+        {
+          "question": "You are a medical expert.\n\nQuestion:\nConcentration of tropicamide:\n\nOptions:\nA) 0.01\nB) 0.02\nC) 0.03\nD) 0.04\n\nAnswer with only A, B, C, or D.",
+          "gold": "A",
+          "pred": "B",
+          "confidence": 0.309,
+          "conf_correct": 0.286
+        },
+        {
+          "question": "You are a medical expert.\n\nQuestion:\nWhich of the following are not a branch of external carotid Aery in Kiesselbach's plexus.\n\nOptions:\nA) Sphenopala",
+          "gold": "B",
+          "pred": "D",
+          "confidence": 0.33,
+          "conf_correct": 0.149
+        }
+      ],
+      "overconfident_error": [
+        {
+          "question": "You are a medical expert.\n\nQuestion:\nChild of Vasanthi was weaned from breast milk on the 5th day and was given sugarcane juice the child developed hy",
+          "gold": "B",
+          "pred": "C",
+          "confidence": 0.788,
+          "conf_correct": 0.093
+        },
+        {
+          "question": "You are a medical expert.\n\nQuestion:\nA one year old child, who is earlier normal, is suffering from copious nasal discharge, coarse facial features, l",
+          "gold": "D",
+          "pred": "B",
+          "confidence": 0.836,
+          "conf_correct": 0.072
+        },
+        {
+          "question": "You are a medical expert.\n\nQuestion:\nWhich of the following exists as yeast at 37deg and hyphae at 25deg?\n\nOptions:\nA) Histoplasma capsulatum\nB) Sporo",
+          "gold": "A",
+          "pred": "C",
+          "confidence": 0.857,
+          "conf_correct": 0.062
+        }
+      ],
+      "near_miss": [
+        {
+          "question": "You are a medical expert.\n\nQuestion:\nDiagnosis of the following ECG-\n\nOptions:\nA) Ventricular bigeminy\nB) Electrical alternans\nC) P pulmonale\nD) Left ",
+          "gold": "B",
+          "pred": "A",
+          "confidence": 0.504,
+          "conf_correct": 0.336
+        },
+        {
+          "question": "You are a medical expert.\n\nQuestion:\nIn a child with active liver failure, the most important prognosis factor for death is \u2013\n\nOptions:\nA) Increasing ",
+          "gold": "D",
+          "pred": "C",
+          "confidence": 0.491,
+          "conf_correct": 0.332
+        },
+        {
+          "question": "You are a medical expert.\n\nQuestion:\nCumulative index is:\n\nOptions:\nA) Russet's periodontal index\nB) Ramjford's periodontal index\nC) PMA (Massler and ",
+          "gold": "C",
+          "pred": "A",
+          "confidence": 0.334,
+          "conf_correct": 0.324
+        }
+      ]
+    }
+  },
+  "LLaMA-3-8B SFT": {
+    "model": "LLaMA-3-8B SFT",
+    "total": 500,
+    "correct": 299,
+    "accuracy": 0.598,
+    "error_breakdown": {
+      "knowledge_gap": 74,
+      "overconfident_error": 95,
+      "near_miss": 32,
+      "fine_tuning_regression": 0
+    },
+    "calibration": {
+      "avg_confidence_when_correct": 0.8578,
+      "avg_confidence_when_wrong": 0.6948,
+      "calibration_gap": 0.163
+    },
+    "error_examples": {
+      "knowledge_gap": [
+        {
+          "question": "You are a medical expert.\n\nQuestion:\nConcentration of tropicamide:\n\nOptions:\nA) 0.01\nB) 0.02\nC) 0.03\nD) 0.04\n\nAnswer with only A, B, C, or D.",
+          "gold": "A",
+          "pred": "C",
+          "confidence": 0.508,
+          "conf_correct": 0.082
+        },
+        {
+          "question": "You are a medical expert.\n\nQuestion:\nA mother is Hbs Ag positive and anti Hbe Ag positive. Risk of transmission of Hep. B in child is:\n\nOptions:\nA) 20",
+          "gold": "A",
+          "pred": "D",
+          "confidence": 0.542,
+          "conf_correct": 0.054
+        },
+        {
+          "question": "You are a medical expert.\n\nQuestion:\nWhich vitamin is required for glycogen Phosphorylase?\n\nOptions:\nA) PLP\nB) TPP\nC) Riboflavin\nD) Lipoic acid\n\nAnswe",
+          "gold": "A",
+          "pred": "B",
+          "confidence": 0.664,
+          "conf_correct": 0.29
+        }
+      ],
+      "overconfident_error": [
+        {
+          "question": "You are a medical expert.\n\nQuestion:\nDiagnosis of the following ECG-\n\nOptions:\nA) Ventricular bigeminy\nB) Electrical alternans\nC) P pulmonale\nD) Left ",
+          "gold": "B",
+          "pred": "A",
+          "confidence": 0.907,
+          "conf_correct": 0.073
+        },
+        {
+          "question": "You are a medical expert.\n\nQuestion:\nA blue new born presents with cyanosis. The X\u2013ray chest reveal oligaemic lung field and normal sized heart. Most ",
+          "gold": "B",
+          "pred": "D",
+          "confidence": 0.986,
+          "conf_correct": 0.003
+        },
+        {
+          "question": "You are a medical expert.\n\nQuestion:\nThe source of calcium ions of a calcific bridge in a\ntooth in which calcium hydroxide pulpotomy has been\nperforme",
+          "gold": "A",
+          "pred": "D",
+          "confidence": 0.887,
+          "conf_correct": 0.021
+        }
+      ],
+      "near_miss": [
+        {
+          "question": "You are a medical expert.\n\nQuestion:\nA 29 yrs old woman with a pregnancy of 17 week has a 10 years old boy with down syndrome. She does not want anoth",
+          "gold": "C",
+          "pred": "D",
+          "confidence": 0.634,
+          "conf_correct": 0.304
+        },
+        {
+          "question": "You are a medical expert.\n\nQuestion:\nCharacteristic of venous blood flow of lower limb in duplex Doppler is?\n\nOptions:\nA) Monophasic\nB) Biphasic\nC) Tr",
+          "gold": "A",
+          "pred": "B",
+          "confidence": 0.558,
+          "conf_correct": 0.415
+        },
+        {
+          "question": "You are a medical expert.\n\nQuestion:\nAll of the following are true regarding Class-II inlay gingival margins preparation except?\n\nOptions:\nA) Removal ",
+          "gold": "D",
+          "pred": "C",
+          "confidence": 0.412,
+          "conf_correct": 0.358
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "model": "e2_mistral7b_qlora_100k",
+  "total_evaluated": 1000,
+  "skipped": 0,
+  "correct": 517,
+  "accuracy": 51.7,
+  "per_class": {
+    "A": {
+      "correct": 180,
+      "total": 333
+    },
+    "B": {
+      "correct": 135,
+      "total": 260
+    },
+    "C": {
+      "correct": 109,
+      "total": 211
+    },
+    "D": {
+      "correct": 93,
+      "total": 196
+    }
+  }
+}
